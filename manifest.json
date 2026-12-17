@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Jump • Study navigator",
+  "description": "Find prompts and answers, load earlier messages and bookmark topics on ChatGPT. Local only.",
+  "version": "2.0.0",
+  "permissions": ["storage"],
+  "content_scripts": [{
+    "matches": ["https://chatgpt.com/*"],
+    "js": ["jump.js"],
+    "run_at": "document_idle"
+  }]
+}
